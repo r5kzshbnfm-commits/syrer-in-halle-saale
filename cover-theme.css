@@ -43,3 +43,5 @@ img:hover,img:active{animation-play-state:paused;transform:scale(1.045) rotate(-
 h1 span,h2 span{color:#fff0b3!important}
 nav{background:rgba(3,31,23,.94)!important;border-top:1px solid rgba(233,189,85,.4)!important;backdrop-filter:blur(14px)}
 .ticker,.marquee{background:#073527!important;color:#fff0b3!important;border-block:1px solid rgba(233,189,85,.4)}
+.hero::before{z-index:0!important;opacity:1!important;background-image:url('media-generation-1640x924-syrer-in-halle-saale-0-2ea8f369-6d5e-4421-bf61-99783eb690a6.webp')!important;background-size:cover!important;background-position:center top!important;background-repeat:no-repeat!important}
+.hero::after{z-index:1!important}
