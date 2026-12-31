@@ -127,3 +127,26 @@ function loadNews(){fixLinks();var h=panel.querySelector('h2');if(!h||h.textCont
 new MutationObserver(loadNews).observe(panel,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});
 })();
 </script>
+<style>.ncard h3,.ncard p,#reader h2,#reader .box p{direction:rtl;text-align:right}.ncard p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}</style>
+<script>
+(function(){
+var origFetch=window.fetch.bind(window);
+window.fetch=function(url,opt){
+if(String(url).indexOf('tagesschau.de/api2u')>-1){
+return origFetch('https://syrer-in-halle-saale.blogspot.com/feeds/posts/default?alt=json&max-results=6').then(function(r){return r.json()}).then(function(j){
+var entries=(j.feed&&j.feed.entry)||[];
+var news=entries.map(function(e){
+var html=(e.content&&e.content.$t)||(e.summary&&e.summary.$t)||'';
+var tmp=document.createElement('div');tmp.innerHTML=html;var text=(tmp.textContent||'').replace(/\s+/g,' ').trim();
+var link='';(e.link||[]).forEach(function(l){if(l.rel==='alternate')link=l.href});
+var img=(e['media$thumbnail']&&e['media$thumbnail'].url)||'';if(img)img=img.replace(/\/s72-c\//,'/s640/');
+return{title:(e.title&&e.title.$t)||'',firstSentence:text.slice(0,2500),date:(e.published&&e.published.$t)||'',teaserImage:{imageVariants:{'16x9-640':img}},detailsweb:link};
+});
+if(!news.length)throw 0;
+return{json:function(){return Promise.resolve({news:news})}};
+}).catch(function(){return origFetch(url,opt)});
+}
+return origFetch(url,opt);
+};
+})();
+</script>
