@@ -1,0 +1,34 @@
+/* واجهة مستوحاة من الغلاف المعتمد: أخضر داكن وذهبي متوهج */
+:root{--ink:#fff7df;--muted:#d8e8dc;--deep:#031f17;--gold:#e9bd55;--gold2:#fff0b3;--line:rgba(233,189,85,.38)}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(900px 520px at 85% -5%,rgba(233,189,85,.24),transparent 60%),radial-gradient(800px 600px at 0 35%,rgba(20,120,82,.35),transparent 60%),linear-gradient(180deg,#052a1f,#031f17 45%,#02150f)!important;color:var(--ink)!important;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:auto -20% -35% -20%;height:55vh;background:radial-gradient(closest-side,rgba(233,189,85,.20),transparent);filter:blur(30px);pointer-events:none;animation:glow 7s ease-in-out infinite alternate;z-index:0}
+@keyframes glow{from{opacity:.45;transform:translateY(20px)}to{opacity:1;transform:translateY(-15px)}}
+.top,header{background:rgba(3,31,23,.88)!important;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)!important;box-shadow:0 10px 35px rgba(0,0,0,.35)}
+.top a,header a,nav a{color:var(--ink)!important}
+nav a{border:1px solid rgba(233,189,85,.45)!important;border-radius:999px!important;padding:.45rem .85rem!important;background:rgba(255,240,179,.06)!important;transition:.25s}
+nav a:hover,nav a:focus{background:linear-gradient(135deg,var(--gold2),var(--gold))!important;color:#17351f!important;box-shadow:0 0 24px rgba(233,189,85,.65);transform:translateY(-2px)}
+.hero{position:relative;overflow:hidden;background:#031f17!important;padding-top:min(57vw,560px)!important;border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;inset:0 0 auto 0;height:min(57vw,560px);background:url('media-generation-1640x924-syrer-in-halle-saale-0-2ea8f369-6d5e-4421-bf61-99783eb690a6.webp') center top/cover no-repeat;animation:coverZoom 20s ease-in-out infinite alternate}
+.hero::after{content:"";position:absolute;left:0;right:0;top:calc(min(57vw,560px) - 110px);height:120px;background:linear-gradient(transparent,#031f17);pointer-events:none}
+@keyframes coverZoom{from{transform:scale(1)}to{transform:scale(1.06)}}
+.heroGrid,.hero>*{position:relative;z-index:2}
+.eyebrow{color:var(--gold2)!important}
+h1,h2,h3{color:var(--gold2)!important;text-shadow:0 2px 24px rgba(233,189,85,.28)}
+p,li,small,.muted,.sub{color:var(--muted)!important}
+a{color:#ffd97a}
+.btn,button,input[type=submit],input[type=button]{border-radius:999px!important;background:linear-gradient(135deg,#fff3bd,#e9bd55 55%,#b9821e)!important;color:#17351f!important;border:1px solid #ffe9a3!important;font-weight:800!important;box-shadow:0 8px 28px rgba(233,189,85,.38),inset 0 1px 0 #fff!important;transition:.25s!important}
+.btn:hover,button:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 14px 38px rgba(233,189,85,.62)}
+section{position:relative;z-index:1;animation:rise .8s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.card,.panel,.box,.item,.tile,.service,.feature,.stat,article{background:linear-gradient(160deg,rgba(13,74,53,.92),rgba(4,38,28,.94))!important;color:var(--ink)!important;border:1px solid var(--line)!important;border-radius:26px!important;box-shadow:0 18px 45px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,240,179,.16)!important;transition:.3s}
+.card:hover,.panel:hover,.box:hover,.item:hover,.tile:hover,article:hover{transform:translateY(-5px);border-color:rgba(255,217,122,.85)!important;box-shadow:0 24px 55px rgba(0,0,0,.45),0 0 30px rgba(233,189,85,.25)!important}
+input,select,textarea{background:rgba(2,21,15,.88)!important;color:var(--ink)!important;border:1px solid var(--line)!important;border-radius:999px!important;padding:.75rem 1rem!important;outline:none}
+textarea{border-radius:22px!important}
+input:focus,select:focus,textarea:focus{border-color:var(--gold)!important;box-shadow:0 0 0 4px rgba(233,189,85,.22),0 0 24px rgba(233,189,85,.35)}
+img{border-radius:22px}
+iframe{border:1px solid var(--line)!important;border-radius:26px!important;box-shadow:0 18px 45px rgba(0,0,0,.4)}
+footer{background:#02150f!important;color:var(--muted)!important;border-top:1px solid var(--line)}
+::selection{background:var(--gold);color:#17351f}
+@media(max-width:640px){.hero{padding-top:57vw!important}.hero::before{height:57vw}.hero::after{top:calc(57vw - 70px);height:80px}nav a{padding:.4rem .65rem!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
