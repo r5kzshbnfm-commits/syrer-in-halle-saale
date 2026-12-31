@@ -66,3 +66,52 @@ new MutationObserver(function(){panel.querySelectorAll('p').forEach(function(p){
 <style>#scene.portrait #wxbar{top:16.4%;background:linear-gradient(135deg,rgba(2,48,32,.88),rgba(0,22,15,.8))}</style>
 <style>#scene.portrait #wxbar{top:18.2%}</style>
 </style>
+<style>
+body.portrait #scene{top:0!important;margin-top:0!important;width:100vw!important;height:100dvh!important}
+body.portrait #cover{width:100%!important;height:100%!important;object-fit:fill!important}
+#newsbox{display:grid;gap:10px;margin:10px 0}
+.ncard{background:#ffffff14;border:1px solid #ffffff33;border-radius:14px;padding:10px;cursor:pointer;text-align:right}
+.ncard img{width:100%;height:120px;object-fit:cover;border-radius:10px}
+.ncard h3{margin:8px 0 4px;font-size:17px;line-height:1.5}
+.ncard time{color:#ffd54d;font-size:13px}
+#reader{position:fixed;inset:0;z-index:99;background:#06231acc;display:none;align-items:center;justify-content:center;padding:16px}
+#reader.open{display:flex}
+#reader .box{background:#0b3d2e;color:#fff;border:1px solid #ffffff44;border-radius:18px;max-width:560px;max-height:88dvh;overflow:auto;padding:18px}
+#reader img{width:100%;border-radius:12px}
+#reader a{color:#ffd54d;font-weight:700}
+#reader button{background:#ffd54d;border:0;border-radius:10px;padding:9px 18px;font-weight:700;cursor:pointer}
+</style>
+<script>
+(function(){
+var panel=document.getElementById('panel');if(!panel)return;
+var reader=document.createElement('div');reader.id='reader';document.body.appendChild(reader);
+function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function openReader(n){
+reader.innerHTML='<div class="box"><button id="rclose">إغلاق ✕</button>'+(n.img?'<img src="'+esc(n.img)+'" alt="">':'')+'<h2 dir="ltr" lang="de">'+esc(n.title)+'</h2><p><time>'+esc(n.date)+'</time></p><p dir="ltr" lang="de">'+esc(n.text)+'</p><p>هذا ملخص الخبر من المصدر الرسمي، ويمكن قراءة المنشور كاملاً هنا:</p><p><a target="_blank" rel="noopener" href="'+esc(n.url)+'">قراءة الخبر كاملاً في المصدر ↗</a></p></div>';
+reader.className='open';
+document.getElementById('rclose').onclick=function(){reader.className=''};
+}
+reader.onclick=function(e){if(e.target===reader)reader.className=''};
+function fixLinks(){panel.querySelectorAll('a').forEach(function(a){if(a.href.indexOf('syrerinhalle.blogspot')>-1){a.href='https://www.mdr.de/sachsen-anhalt/index.html';a.textContent='أخبار ساكسونيا-أنهالت – MDR ↗'}})}
+function loadNews(){
+var h=panel.querySelector('h2');if(!h||h.textContent.trim()!=='أخبار')return;
+fixLinks();
+if(panel.querySelector('#newsbox'))return;
+var box=document.createElement('div');box.id='newsbox';box.innerHTML='<p>جارٍ تحميل أحدث الأخبار…</p>';
+var p=panel.querySelector('p');if(p&&p.nextSibling)panel.insertBefore(box,p.nextSibling);else panel.appendChild(box);
+fetch('https://www.tagesschau.de/api2u/news/?regions=14').then(function(r){return r.json()}).then(function(j){
+var items=(j.news||[]).slice(0,6);if(!items.length)throw 0;
+box.innerHTML='';
+items.forEach(function(n){
+var img=n.teaserImage&&n.teaserImage.imageVariants?(n.teaserImage.imageVariants['16x9-640']||n.teaserImage.imageVariants['16x9-512']||''):'';
+var d=n.date?new Date(n.date).toLocaleString('ar-DE',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}):'';
+var card=document.createElement('article');card.className='ncard';card.tabIndex=0;
+card.innerHTML=(img?'<img src="'+esc(img)+'" alt="">':'')+'<h3 dir="ltr" lang="de">'+esc(n.title)+'</h3><time>'+esc(d)+'</time><p dir="ltr" lang="de">'+esc(n.firstSentence||'')+'</p><strong>اضغط لقراءة المنشور</strong>';
+card.onclick=function(){openReader({title:n.title,text:n.firstSentence||'',date:d,img:img,url:n.detailsweb||n.shareURL||'https://www.tagesschau.de/'})};
+box.appendChild(card);
+});
+}).catch(function(){box.innerHTML='<p>تعذّر تحميل الأخبار الآن، جرّب الروابط التالية:</p>'});
+}
+new MutationObserver(function(){fixLinks();loadNews()}).observe(panel,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});
+})();
+</script>
