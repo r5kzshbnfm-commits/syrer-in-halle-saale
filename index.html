@@ -150,3 +150,30 @@ return origFetch(url,opt);
 };
 })();
 </script>
+<style>body.portrait #wxbar{top:19.2%!important}.panel-logo{width:58px;height:58px;object-fit:contain;background:#fff;border-radius:14px;padding:3px;vertical-align:middle;margin-inline-end:10px}</style>
+<script>
+(function(){
+var logo='logo-hilal-halle.webp';
+['icon','apple-touch-icon','shortcut icon'].forEach(function(rel){var l=document.createElement('link');l.rel=rel;l.type='image/webp';l.href=logo;document.head.appendChild(l)});
+var og=document.createElement('meta');og.setAttribute('property','og:image');og.content=logo;document.head.appendChild(og);
+var panel=document.getElementById('panel');
+function addLogo(){if(!panel)return;var h=panel.querySelector('h2');if(h&&!h.querySelector('.panel-logo')){var im=document.createElement('img');im.src=logo;im.alt='شعار السوريين في هالي زالي';im.className='panel-logo';h.insertBefore(im,h.firstChild)}}
+if(panel)new MutationObserver(addLogo).observe(panel,{childList:true,subtree:true});
+var prevFetch=window.fetch.bind(window);
+window.fetch=function(url,opt){
+if(String(url).indexOf('tagesschau.de/api2u')>-1){
+return new Promise(function(resolve,reject){
+var cb='__blogNews'+Date.now();var done=false;
+var timer=setTimeout(function(){if(!done){done=true;reject(new Error('timeout'))}},9000);
+window[cb]=function(j){if(done)return;done=true;clearTimeout(timer);try{delete window[cb]}catch(e){}
+var entries=(j.feed&&j.feed.entry)||[];
+var news=entries.map(function(e){var html=(e.content&&e.content.$t)||(e.summary&&e.summary.$t)||'';var tmp=document.createElement('div');tmp.innerHTML=html;var text=(tmp.textContent||'').replace(/\s+/g,' ').trim();var link='';(e.link||[]).forEach(function(l){if(l.rel==='alternate')link=l.href});var img=(e['media$thumbnail']&&e['media$thumbnail'].url)||'';if(img)img=img.replace(/\/s72-c\//,'/s640/');return{title:(e.title&&e.title.$t)||'',firstSentence:text.slice(0,2500),date:(e.published&&e.published.$t)||'',teaserImage:{imageVariants:{'16x9-640':img}},detailsweb:link}});
+if(!news.length){reject(new Error('empty'));return}
+resolve({json:function(){return Promise.resolve({news:news})}});};
+var s=document.createElement('script');s.src='https://syrer-in-halle-saale.blogspot.com/feeds/posts/default?alt=json-in-script&max-results=6&callback='+cb;s.onerror=function(){if(!done){done=true;clearTimeout(timer);reject(new Error('load'))}};document.head.appendChild(s);
+}).catch(function(){return prevFetch(url,opt)});
+}
+return prevFetch(url,opt);
+};
+})();
+</script>
