@@ -1,82 +1,107 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#007a3d">
 <title>السوريين في هالي زالي | Syrer in Halle (Saale)</title>
-<meta name="description" content="أخبار وخدمات وإقامة وعمل ولغة ومواعيد وخريطة وعطل ومحلات وشركات ومعالم للسوريين والعرب في هاله (زاله).">
-<meta property="og:image" content="cover.svg"><link rel="icon" href="cover.svg">
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800;900&display=swap" rel="stylesheet">
+<meta name="description" content="منصة الجالية السورية والعربية في هاله (زاله): أخبار وخدمات وإقامة وعمل ولغة ومواعيد وخريطة وعطل ومحلات وشركات ومعالم.">
+<meta property="og:title" content="السوريين في هالي زالي">
+<meta property="og:description" content="بيت الجالية العربية في هاله (زاله) — كل ما تحتاجه في مكان واحد.">
+<meta property="og:image" content="cover.svg?v=3">
+<link rel="icon" href="cover.svg?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Amiri:wght@700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Cairo,system-ui,Arial,sans-serif;color:#1c2420;background:radial-gradient(800px 420px at 90% -5%,rgba(0,122,61,.13),transparent 60%),radial-gradient(700px 420px at 0 18%,rgba(206,17,38,.07),transparent 55%),linear-gradient(180deg,#fff,#f4f6f5 45%,#eef2f0)}
-a{color:inherit;text-decoration:none}.wrap{width:min(1180px,94%);margin:auto}
-.flagbar{height:12px;background:linear-gradient(180deg,#007a3d 0 33%,#fff 33% 66%,#1c2420 66%)}
-.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:2px solid #dfe6e2;box-shadow:0 8px 30px rgba(28,36,32,.06)}
-.topin{display:flex;align-items:center;gap:12px;padding:10px 0}.brand{display:flex;align-items:center;gap:10px;font-weight:900}.brand img{width:78px;height:44px;object-fit:cover;border-radius:10px;border:1px solid #d8dedb;background:#fff}.brand small{display:block;color:#007a3d;font-size:11px;letter-spacing:1px}
-nav{margin-inline-start:auto;display:flex;gap:4px;overflow:auto;white-space:nowrap}nav a{padding:8px 11px;border-radius:999px;font-size:14px;font-weight:800;color:#37423c}nav a:hover{background:#e7f2eb;color:#007a3d}
-.ticker{display:flex;background:#1c2420;color:#fff;overflow:hidden}.ticker b{background:#ce1126;color:#fff;padding:9px 16px;z-index:2}.track{display:flex;gap:48px;align-items:center;white-space:nowrap;padding-inline-start:24px;animation:tick 38s linear infinite;font-weight:700}@keyframes tick{to{transform:translateX(55%)}}
-.hero{padding:30px 0 18px;text-align:center}.logoFrame{border:1px solid #d8dedb;border-radius:28px;overflow:hidden;box-shadow:0 28px 70px rgba(28,36,32,.16);background:#fff}.logoFrame img{width:100%;display:block;aspect-ratio:1200/630;object-fit:cover}
-.hero h1{font-size:clamp(34px,7vw,64px);line-height:1.2;margin:24px 0 6px;font-weight:900}.green{color:#007a3d}.red{color:#ce1126}.hero p{color:#4c5a53;font-size:clamp(16px,2.6vw,21px);max-width:840px;margin:8px auto;line-height:1.9}
-.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:20px 0}.btn{display:inline-flex;gap:8px;align-items:center;padding:13px 22px;border-radius:999px;font-weight:900;border:1px solid #cfd8d3;background:#fff;cursor:pointer;color:#1c2420;font-family:inherit;font-size:16px}.btn.primary{background:linear-gradient(135deg,#007a3d,#00a651);color:#fff;border-color:#007a3d;box-shadow:0 12px 28px rgba(0,122,61,.28)}.btn:hover{transform:translateY(-2px)}
-.live{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}.glass{background:#fff;border:1px solid #dfe6e2;border-top:5px solid #007a3d;border-radius:22px;padding:18px;box-shadow:0 16px 40px rgba(28,36,32,.08)}.glass .lab{color:#007a3d;font-weight:900}.big{font-size:clamp(26px,5vw,42px);font-weight:900;line-height:1.25}.muted{color:#68766f}
-.search{display:flex;gap:10px;background:#fff;border:2px solid #007a3d;padding:10px;border-radius:999px;margin:22px 0;box-shadow:0 14px 34px rgba(0,122,61,.12)}.search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:#1c2420;font:inherit;font-size:17px;padding:8px 14px}.search button{border:0;border-radius:999px;padding:11px 24px;background:#007a3d;color:#fff;font:inherit;font-weight:900;cursor:pointer}
-section{padding:30px 0}.secHead{display:flex;align-items:end;justify-content:space-between;gap:14px;margin-bottom:16px}.secHead h2{margin:0;font-size:clamp(26px,5vw,40px);font-weight:900}.secHead p{margin:4px 0;color:#68766f}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{position:relative;overflow:hidden;background:#fff;border:1px solid #dfe6e2;border-radius:24px;padding:22px;transition:.25s;box-shadow:0 14px 36px rgba(28,36,32,.07)}.card:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,#007a3d,#dfe6e2,#ce1126,#1c2420)}.card:hover{transform:translateY(-5px);border-color:#007a3d;box-shadow:0 24px 50px rgba(28,36,32,.13)}.ico{font-size:36px}.card h3{margin:10px 0 6px;font-size:21px}.card p{color:#4c5a53;margin:0 0 10px;line-height:1.85}.card a.more{color:#007a3d;font-weight:900}.tag{display:inline-block;background:#e7f2eb;color:#007a3d;border-radius:999px;padding:3px 11px;font-size:13px;font-weight:900}
-.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.post{background:#fff;border:1px solid #dfe6e2;border-top:6px solid #007a3d;border-radius:22px;padding:20px}.post h3{margin:6px 0;line-height:1.6}.post time{color:#ce1126;font-weight:800;font-size:13px}.post a{color:#007a3d;font-weight:900}
-.mapFrame{width:100%;height:440px;border:1px solid #d8dedb;border-radius:26px;box-shadow:0 20px 50px rgba(28,36,32,.12);background:#fff}
-table{width:100%;border-collapse:collapse;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 14px 36px rgba(28,36,32,.08)}th{background:#007a3d;color:#fff;padding:14px;text-align:right}td{padding:13px 14px;border-top:1px solid #e7edea}tr:hover td{background:#f2f7f4}
-.links{display:flex;flex-wrap:wrap;gap:10px}.links a{padding:11px 17px;border-radius:999px;background:#fff;border:1px solid #cfd8d3;font-weight:800}.links a:hover{background:#007a3d;color:#fff}
-.share{display:flex;gap:10px;flex-wrap:wrap}.share a,.share button{padding:12px 20px;border-radius:14px;font-weight:900;border:0;cursor:pointer;font-family:inherit;font-size:15px;color:#fff}.wa{background:#128c4a}.tg{background:#229ed9}.fb{background:#1877f2}.cp{background:#1c2420}
-footer{margin-top:30px;padding:34px 0 96px;border-top:1px solid #dfe6e2;background:#fff;text-align:center;color:#68766f}footer img{width:min(460px,92%);border-radius:18px;border:1px solid #d8dedb}
-.bottomNav{display:none}.note{background:#fff8e6;border:1px solid #ecd28a;border-radius:16px;padding:14px 18px;color:#5c4a12;line-height:1.9}
-@media(max-width:820px){nav{display:none}.live,.grid,.posts{grid-template-columns:1fr}.hero{padding-top:16px}.logoFrame{border-radius:20px}.mapFrame{height:360px}.bottomNav{display:flex;position:fixed;bottom:0;inset-inline:0;z-index:60;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-top:2px solid #007a3d;justify-content:space-around;padding:9px 4px calc(9px + env(safe-area-inset-bottom))}.bottomNav a{font-size:12px;font-weight:800;text-align:center}.bottomNav span{display:block;font-size:20px}}
-@media(prefers-reduced-motion:reduce){.track{animation:none}html{scroll-behavior:auto}}
+:root{color-scheme:light dark;--bg:#f6f8f7;--surface:#ffffff;--surface2:#eef4f0;--ink:#17211c;--muted:#5d6d64;--line:#dde6df;--green:#007a3d;--green2:#00a651;--red:#ce1126;--dark:#121a16;--shadow:0 24px 60px rgba(18,26,22,.12);--radius:26px}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1411;--surface:#17201b;--surface2:#1d2821;--ink:#f0f5f1;--muted:#a9bab0;--line:#2a3830;--shadow:0 24px 60px rgba(0,0,0,.45)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Cairo,system-ui,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{width:min(1200px,92%);margin:auto}
+.flagbar{height:10px;background:linear-gradient(180deg,var(--green) 0 33%,#fff 33% 66%,#141a17 66%);position:relative}.flagbar:after{content:"★★★";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--red);font-size:7px;letter-spacing:14px;line-height:1}
+.top{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:blur(18px) saturate(1.4);border-bottom:1px solid var(--line)}
+.topin{display:flex;align-items:center;gap:14px;padding:12px 0}.brand{display:flex;align-items:center;gap:12px;font-weight:900;line-height:1.25}.brand img{width:86px;height:48px;object-fit:cover;border-radius:12px;border:1px solid var(--line);background:#fff;box-shadow:0 10px 24px rgba(0,0,0,.12)}.brand small{display:block;color:var(--green);font-size:10px;letter-spacing:2.5px;font-weight:800}
+nav{margin-inline-start:auto;display:flex;gap:2px;overflow:auto;white-space:nowrap;scrollbar-width:none}nav::-webkit-scrollbar{display:none}nav a{padding:9px 13px;border-radius:999px;font-size:14px;font-weight:800;color:var(--muted)}nav a:hover{background:var(--surface2);color:var(--green)}
+.ticker{display:flex;background:var(--dark);color:#fff;overflow:hidden;border-bottom:3px solid var(--green)}.ticker b{background:var(--red);padding:10px 18px;z-index:2;white-space:nowrap}.track{display:flex;gap:56px;align-items:center;white-space:nowrap;padding-inline-start:28px;animation:tick 40s linear infinite;font-weight:700}@keyframes tick{to{transform:translateX(55%)}}
+.hero{position:relative;padding:54px 0 30px}.hero:before{content:"";position:absolute;inset:-40px -20% auto;height:520px;background:radial-gradient(560px 300px at 82% 0,rgba(0,166,81,.20),transparent 65%),radial-gradient(460px 260px at 8% 10%,rgba(206,17,38,.10),transparent 65%);pointer-events:none}
+.heroGrid{position:relative;display:grid;grid-template-columns:1.02fr .98fr;gap:38px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-weight:900;color:var(--green);box-shadow:0 10px 26px rgba(0,0,0,.07);font-size:14px}.eyebrow i{width:9px;height:9px;border-radius:50%;background:var(--green2);box-shadow:0 0 0 5px rgba(0,166,81,.16)}
+.hero h1{font-family:Amiri,Cairo,serif;font-size:clamp(44px,7.4vw,82px);line-height:1.18;margin:20px 0 12px;font-weight:700}.hero h1 .green{color:var(--green)}.hero h1 .red{color:var(--red)}
+.lead{color:var(--muted);font-size:clamp(17px,2.4vw,21px);line-height:2;margin:0;max-width:620px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 22px}.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:999px;font-weight:900;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font-family:inherit;font-size:16px;transition:.22s}.btn.primary{background:linear-gradient(135deg,var(--green),var(--green2));color:#fff;border-color:transparent;box-shadow:0 16px 34px rgba(0,122,61,.34)}.btn:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.stats{display:flex;gap:26px;flex-wrap:wrap}.stat b{display:block;font-size:26px;line-height:1.2}.stat span{color:var(--muted);font-size:13px;font-weight:700}
+.coverCard{position:relative;transform:rotate(-1.2deg);transition:.35s}.coverCard:hover{transform:rotate(0) translateY(-5px)}.coverCard img{width:100%;display:block;aspect-ratio:1200/630;object-fit:cover;border-radius:30px;border:1px solid var(--line);box-shadow:0 38px 90px rgba(18,26,22,.28);background:#fff}.coverCard:after{content:"العلم السوري الجديد ★★★";position:absolute;bottom:16px;inset-inline-start:16px;background:rgba(18,26,22,.88);color:#fff;padding:8px 16px;border-radius:999px;font-weight:900;font-size:13px;backdrop-filter:blur(8px)}
+.livePanel{position:relative;margin-top:38px;background:linear-gradient(135deg,#063d22,#007a3d 58%,#0a5c31);color:#fff;border-radius:30px;padding:26px;box-shadow:0 30px 70px rgba(0,122,61,.32);overflow:hidden}.livePanel:before{content:"";position:absolute;inset:auto -80px -140px auto;width:340px;height:340px;border-radius:50%;border:44px solid rgba(255,255,255,.08)}
+.live{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative}.live .lab{opacity:.85;font-weight:800}.big{font-size:clamp(28px,5vw,44px);font-weight:900;line-height:1.3}.live .muted{color:#d7ecdf}
+.search{position:relative;display:flex;gap:10px;background:var(--surface);border:1px solid var(--line);padding:9px;border-radius:999px;margin-top:20px;box-shadow:var(--shadow)}.search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-size:17px;padding:9px 16px}.search input::placeholder{color:var(--muted)}.search button{border:0;border-radius:999px;padding:12px 28px;background:var(--dark);color:#fff;font:inherit;font-weight:900;cursor:pointer}
+.chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.chips a{background:var(--surface);border:1px solid var(--line);padding:8px 15px;border-radius:999px;font-weight:800;font-size:14px}.chips a:hover{border-color:var(--green);color:var(--green)}
+section{padding:44px 0 8px}.secHead{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px}.kicker{color:var(--red);font-weight:900;letter-spacing:1px;font-size:13px}.secHead h2{margin:2px 0;font-size:clamp(30px,5vw,44px);font-weight:900;line-height:1.3}.secHead p{margin:0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:25px;box-shadow:0 14px 38px rgba(18,26,22,.06);transition:.25s;overflow:hidden}.card:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,var(--green) 0 38%,#e8edea 38% 62%,var(--red) 62% 72%,#141a17 72%)}.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:color-mix(in srgb,var(--green) 45%,var(--line))}
+.ico{width:58px;height:58px;display:grid;place-items:center;font-size:29px;background:var(--surface2);border-radius:18px}.card h3{margin:15px 0 6px;font-size:21px;line-height:1.5}.card p{color:var(--muted);margin:0 0 12px;line-height:1.9}.card a.more{color:var(--green);font-weight:900}.tag{display:inline-block;background:var(--surface2);color:var(--green);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:900}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.post{background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--green);border-radius:24px;padding:23px;box-shadow:0 14px 38px rgba(18,26,22,.06)}.post h3{margin:7px 0;line-height:1.65}.post time{color:var(--red);font-weight:900;font-size:13px}.post a{color:var(--green);font-weight:900}
+.mapFrame{width:100%;height:450px;border:1px solid var(--line);border-radius:30px;box-shadow:var(--shadow);background:var(--surface)}
+.tableWrap{overflow:auto;border-radius:24px;box-shadow:0 14px 38px rgba(18,26,22,.07)}table{width:100%;border-collapse:collapse;background:var(--surface);min-width:560px}th{background:var(--green);color:#fff;padding:15px;text-align:right}td{padding:13px 15px;border-top:1px solid var(--line)}tbody tr:hover td{background:var(--surface2)}
+.links{display:flex;flex-wrap:wrap;gap:10px}.links a{padding:11px 18px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-weight:800}.links a:hover{background:var(--green);color:#fff;border-color:var(--green)}
+.share{display:flex;gap:10px;flex-wrap:wrap}.share a,.share button{padding:12px 20px;border-radius:15px;font-weight:900;border:0;cursor:pointer;font-family:inherit;font-size:15px;color:#fff}.wa{background:#128c4a}.tg{background:#229ed9}.fb{background:#1877f2}.cp{background:var(--dark)}
+.note{background:color-mix(in srgb,#f5c542 14%,var(--surface));border:1px solid color-mix(in srgb,#f5c542 55%,var(--line));border-radius:18px;padding:16px 20px;line-height:1.95;margin-top:18px}
+footer{margin-top:56px;background:var(--dark);color:#dbe7de;padding:48px 0 104px;text-align:center}footer img{width:min(480px,92%);border-radius:22px;border:1px solid rgba(255,255,255,.18)}footer a{color:#7ee2a8;font-weight:800}
+.bottomNav{display:none}.muted{color:var(--muted)}
+@media(max-width:900px){.heroGrid{grid-template-columns:1fr;gap:28px}.grid,.posts,.live{grid-template-columns:1fr}nav{display:none}.hero{padding-top:34px}.coverCard{transform:none}.mapFrame{height:370px}}
+@media(max-width:700px){.bottomNav{display:flex;position:fixed;bottom:0;inset-inline:0;z-index:70;background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(16px);border-top:2px solid var(--green);justify-content:space-around;padding:9px 4px calc(9px + env(safe-area-inset-bottom))}.bottomNav a{font-size:12px;font-weight:900;text-align:center}.bottomNav span{display:block;font-size:20px}.brand img{width:70px;height:40px}.livePanel{padding:21px;border-radius:24px}section{padding-top:36px}}
+@media(prefers-reduced-motion:reduce){.track{animation:none}html{scroll-behavior:auto}.card,.btn,.coverCard{transition:none}}
 </style></head><body>
-<div class="flagbar"></div>
+<div class="flagbar" aria-hidden="true"></div>
 <header class="top"><div class="wrap topin">
-<a class="brand" href="#top"><img src="cover.svg" alt="شعار السوريين في هالي زالي"><span>السوريين في هالي زالي<small>SYRER IN HALLE (SAALE)</small></span></a>
+<a class="brand" href="#top"><img src="cover.svg?v=3" alt="شعار السوريين في هالي زالي"><span>السوريين في هالي زالي<small>SYRER IN HALLE (SAALE)</small></span></a>
 <nav><a href="#news">الأخبار</a><a href="#services">الخدمات</a><a href="#residence">الإقامة</a><a href="#companies">العمل والشركات</a><a href="#language">اللغة</a><a href="#map">الخريطة</a><a href="#shops">المحلات</a><a href="#sights">المعالم</a><a href="https://syrer-in-halle-saale.blogspot.com/">المدونة</a></nav>
 </div></header>
-<div class="ticker"><b>عاجل هاله</b><div class="track" id="ticker"><span>مرحباً بكم في منصة السوريين في هالي زالي</span><span>أخبار وخدمات وإقامة وعمل ولغة ومواعيد ومحلات ومعالم في هاله</span><span>تحققوا دائماً من المواعيد والشروط في المصدر الرسمي قبل الذهاب</span></div></div>
+<div class="ticker"><b>🔴 عاجل هاله</b><div class="track" id="ticker"><span>مرحباً بكم في منصة السوريين في هالي زالي</span><span>أخبار وخدمات وإقامة وعمل ولغة ومواعيد ومحلات ومعالم في هاله</span><span>تحققوا دائماً من المواعيد والشروط في المصدر الرسمي قبل الذهاب</span></div></div>
 <main class="wrap" id="top">
-<div class="hero">
-<div class="logoFrame"><img src="cover.svg" alt="السوريين في هالي زالي — Syrer in Halle Saale"></div>
-<h1>بيت الجالية العربية في <span class="green">هاله</span> <span class="red">(زاله)</span></h1>
-<p>أخبار وخدمات وإقامة وعمل ولغة ومواعيد، وخريطة المدينة والعطل والمحلات والشركات والمعالم — كل ما يحتاجه السوريون والعرب في هاله وألمانيا في مكان واحد.</p>
-<div class="cta"><a class="btn primary" href="#news">📰 آخر الأخبار</a><a class="btn" href="#companies">💼 شركات العمل</a><a class="btn" href="#map">🗺️ خريطة هاله</a><a class="btn" href="https://syrer-in-halle-saale.blogspot.com/">✍️ المدونة</a><button class="btn" id="shareBtn" type="button">↗ مشاركة</button></div>
-<div class="live">
-<div class="glass"><div class="lab">🕐 ساعة هاله الآن</div><div class="big" id="clock">--:--:--</div><div class="muted" id="dateLine">Europe/Berlin</div></div>
-<div class="glass"><div class="lab">🌤️ طقس هاله (زاله)</div><div class="big" id="weather">جارٍ التحميل…</div><div class="muted" id="weatherSub">Halle (Saale)</div></div>
-<div class="glass"><div class="lab">📍 مدينتنا</div><div class="big">Halle (Saale)</div><div class="muted">Sachsen-Anhalt · ألمانيا</div></div>
+<div class="hero"><div class="heroGrid">
+<div>
+<span class="eyebrow"><i></i> منصة الجالية السورية والعربية في هاله</span>
+<h1>بيت الجالية في <span class="green">هاله</span> <span class="red">(زاله)</span></h1>
+<p class="lead">أخبار وخدمات وإقامة وعمل ولغة ومواعيد، وخريطة المدينة والعطل والمحلات العربية وشركات التوظيف والمعالم — دليلك الكامل للحياة في هاله وألمانيا، بروابط رسمية وبيانات موثقة.</p>
+<div class="cta"><a class="btn primary" href="#news">📰 آخر الأخبار</a><a class="btn" href="#companies">💼 شركات العمل</a><a class="btn" href="#map">🗺️ خريطة هاله</a><button class="btn" id="shareBtn" type="button">↗ مشاركة</button></div>
+<div class="stats"><div class="stat"><b>9+</b><span>شركات عمل موثقة</span></div><div class="stat"><b>11</b><span>عطلة رسمية 2027</span></div><div class="stat"><b>24/7</b><span>ساعة وطقس هاله</span></div></div>
 </div>
+<div class="coverCard"><img src="cover.svg?v=3" alt="السوريين في هالي زالي — العلم السوري الجديد"></div>
+</div>
+<div class="livePanel"><div class="live">
+<div><div class="lab">🕐 ساعة هاله الآن</div><div class="big" id="clock">--:--:--</div><div class="muted" id="dateLine">Europe/Berlin</div></div>
+<div><div class="lab">🌤️ طقس هاله (زاله)</div><div class="big" id="weather">جارٍ التحميل…</div><div class="muted" id="weatherSub">Halle (Saale)</div></div>
+<div><div class="lab">📍 مدينتنا</div><div class="big">Halle (Saale)</div><div class="muted">Sachsen-Anhalt · ألمانيا</div></div>
+</div></div>
 <form class="search" id="searchForm" role="search"><input id="q" type="search" placeholder="🔎 ابحث: شركة، محل عربي، إقامة، موعد، معلم…" aria-label="بحث"><button type="submit">بحث</button></form>
+<div class="chips"><a href="#companies">Zeitarbeit</a><a href="#companies">Security</a><a href="#shops">محلات عربية</a><a href="#holidays">عطل 2027</a><a href="#sights">معالم أثرية</a><a href="https://syrer-in-halle-saale.blogspot.com/">✍️ المدونة</a><a href="https://www.facebook.com/profile.php?id=100069102078265">فيسبوك</a></div>
 <p class="muted">البحث يصفّي البطاقات في هذه الصفحة، وزر «بحث» يبحث أيضاً في المدونة. البيانات محققة من مواقع الجهات والشركات بتاريخ 31.12.2026 — تحقق قبل الذهاب لأن المواعيد قد تتغير.</p>
 </div>
 
-<section id="news"><div class="secHead"><div><h2>📰 الأخبار</h2><p>آخر منشورات المدونة وصفحة فيسبوك وأخبار المدينة</p></div><a class="btn" href="https://syrer-in-halle-saale.blogspot.com/">كل الأخبار ←</a></div>
+<section id="news"><div class="secHead"><div><div class="kicker">01 · آخر المستجدات</div><h2>📰 الأخبار</h2><p>آخر منشورات المدونة وصفحة فيسبوك وأخبار المدينة</p></div><a class="btn" href="https://syrer-in-halle-saale.blogspot.com/">كل الأخبار ←</a></div>
 <div class="posts" id="latestPosts"><article class="post"><time>المدونة</time><h3>جارٍ تحميل آخر المنشورات…</h3><a href="https://syrer-in-halle-saale.blogspot.com/">افتح المدونة</a></article></div>
-<div class="grid" style="margin-top:16px">
+<div class="grid" style="margin-top:18px">
 <article class="card" data-search="أخبار مدينة هاله"><div class="ico">🏙️</div><h3>أخبار مدينة هاله</h3><p>الموقع الرسمي لمدينة هاله: إعلانات وخدمات وفعاليات.</p><a class="more" href="https://www.halle.de/">halle.de ←</a></article>
 <article class="card" data-search="فيسبوك صفحة أخبار"><div class="ico">📣</div><h3>صفحة فيسبوك</h3><p>المنشورات اليومية والتفاعل مع الجالية.</p><a class="more" href="https://www.facebook.com/profile.php?id=100069102078265">افتح الصفحة ←</a></article>
 <article class="card" data-search="أخبار الولاية MDR"><div class="ico">📺</div><h3>أخبار الولاية</h3><p>أخبار ساكسونيا-أنهالت من MDR.</p><a class="more" href="https://www.mdr.de/sachsen-anhalt/index.html">MDR ←</a></article>
 </div></section>
 
-<section id="map"><div class="secHead"><div><h2>🗺️ خريطة مدينة هاله</h2><p>تصفّح المدينة والأحياء والمواصلات والمعالم</p></div></div>
+<section id="map"><div class="secHead"><div><div class="kicker">02 · استكشف المدينة</div><h2>🗺️ خريطة مدينة هاله</h2><p>الأحياء والمواصلات والمعالم على خريطة تفاعلية</p></div></div>
 <iframe class="mapFrame" title="خريطة هاله (زاله)" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=11.8200%2C51.4100%2C12.0900%2C51.5600&amp;layer=mapnik&amp;marker=51.4825%2C11.9705"></iframe>
-<div class="links" style="margin-top:14px"><a href="https://www.openstreetmap.org/search?query=Halle%20(Saale)">OpenStreetMap</a><a href="https://www.google.com/maps/search/Halle+(Saale)">Google Maps</a><a href="https://www.havag.com/">🚋 مواصلات HAVAG</a><a href="https://www.bahn.de/">🚆 Deutsche Bahn</a><a href="https://www.halle.de/">موقع المدينة</a></div></section>
+<div class="links" style="margin-top:16px"><a href="https://www.openstreetmap.org/search?query=Halle%20(Saale)">OpenStreetMap</a><a href="https://www.google.com/maps/search/Halle+(Saale)">Google Maps</a><a href="https://www.havag.com/">🚋 مواصلات HAVAG</a><a href="https://www.bahn.de/">🚆 Deutsche Bahn</a><a href="https://www.halle.de/">موقع المدينة</a></div></section>
 
-<section id="services"><div class="secHead"><div><h2>🧭 الخدمات والمواعيد</h2><p>تسجيل السكن والبلدية والصحة والمواصلات</p></div></div><div class="grid">
-<article class="card" data-search="تسجيل سكن Anmeldung بلدية موعد"><div class="ico">🏠</div><h3>تسجيل السكن Anmeldung</h3><p>تسجيل العنوان وشهادة السكن من مكاتب المواطنين.</p><a class="more" href="https://service.halle.de/">بوابة خدمات هاله ←</a></article>
+<section id="services"><div class="secHead"><div><div class="kicker">03 · حياتك اليومية</div><h2>🧭 الخدمات والمواعيد</h2><p>تسجيل السكن والبلدية والصحة والمواصلات</p></div></div><div class="grid">
+<article class="card" data-search="تسجيل سكن Anmeldung بلدية موعد"><div class="ico">🏠</div><h3>تسجيل السكن Anmeldung</h3><p>تسجيل العنوان وشهادة السكن من مكاتب المواطنين، وحجز المواعيد إلكترونياً.</p><a class="more" href="https://service.halle.de/">بوابة خدمات هاله ←</a></article>
 <article class="card" data-search="مواصلات ترام HAVAG تذكرة"><div class="ico">🚋</div><h3>المواصلات HAVAG</h3><p>الترام والباص والتذاكر والاشتراكات في هاله.</p><a class="more" href="https://www.havag.com/">havag.com ←</a></article>
-<article class="card" data-search="صحة طبيب طوارئ 116117 112"><div class="ico">🩺</div><h3>الصحة والطوارئ</h3><p>الأطباء المناوبون 116117، والطوارئ 112.</p><a class="more" href="https://www.116117.de/">116117.de ←</a></article>
+<article class="card" data-search="صحة طبيب طوارئ 116117 112"><div class="ico">🩺</div><h3>الصحة والطوارئ</h3><p>الأطباء المناوبون على الرقم 116117، والطوارئ على 112.</p><a class="more" href="https://www.116117.de/">116117.de ←</a></article>
 </div></section>
 
-<section id="residence"><div class="secHead"><div><h2>🪪 الإقامة</h2><p>الأجانب واللجوء ولمّ الشمل والجنسية</p></div></div><div class="grid">
+<section id="residence"><div class="secHead"><div><div class="kicker">04 · أوراقك الرسمية</div><h2>🪪 الإقامة</h2><p>الأجانب واللجوء ولمّ الشمل والجنسية</p></div></div><div class="grid">
 <article class="card" data-search="إقامة أجانب Ausländerbehörde تمديد"><div class="ico">🛂</div><h3>دائرة الأجانب</h3><p>تمديد الإقامة وتصاريحها عبر موقع مدينة هاله الرسمي.</p><a class="more" href="https://www.halle.de/">halle.de ←</a></article>
 <article class="card" data-search="لجوء BAMF حماية اندماج"><div class="ico">⚖️</div><h3>BAMF</h3><p>إجراءات اللجوء والاندماج ودورات اللغة رسمياً.</p><a class="more" href="https://www.bamf.de/">bamf.de ←</a></article>
-<article class="card" data-search="لم شمل جنسية إقامة دائمة"><div class="ico">👨‍👩‍👧</div><h3>لمّ الشمل والجنسية</h3><p>إرشادات رسمية متعددة اللغات.</p><a class="more" href="https://www.make-it-in-germany.com/">Make it in Germany ←</a></article>
+<article class="card" data-search="لم شمل جنسية إقامة دائمة"><div class="ico">👨‍👩‍👧</div><h3>لمّ الشمل والجنسية</h3><p>إرشادات رسمية متعددة اللغات عن الإقامة ولمّ الشمل والتجنّس.</p><a class="more" href="https://www.make-it-in-germany.com/">Make it in Germany ←</a></article>
 </div></section>
 
-<section id="companies"><div class="secHead"><div><h2>💼 العمل والشركات في هاله</h2><p>شركات توظيف مؤقت Zeitarbeit وأمن Security وتنظيف — عناوين وهواتف ومواعيد موثقة من مواقعها</p></div></div><div class="grid">
+<section id="companies"><div class="secHead"><div><div class="kicker">05 · فرص العمل</div><h2>💼 العمل والشركات في هاله</h2><p>توظيف مؤقت Zeitarbeit وأمن Security وتنظيف — عناوين وهواتف ومواعيد موثقة من مواقع الشركات</p></div></div><div class="grid">
 <article class="card" data-search="Adecco Zeitarbeit توظيف مؤقت عمل"><span class="tag">Zeitarbeit</span><h3>Adecco Halle</h3><p>📍 Am Leipziger Turm 5–7, 06108 Halle<br>🕐 الاثنين–الجمعة 8:00–17:00<br>📞 <a href="tel:+49345212130">0345 212130</a></p><a class="more" href="https://www.adecco.com/de-de/standorte/sachsen-anhalt/halle-saale/adecco-halle-saale">الموقع والوظائف ←</a></article>
 <article class="card" data-search="Piening Zeitarbeit توظيف مؤقت عمل"><span class="tag">Zeitarbeit</span><h3>Piening Personal</h3><p>📍 Rathausstraße 13, 06108 Halle<br>🕐 الاثنين–الخميس 8:30–16:30، الجمعة 8:30–15:30<br>📞 <a href="tel:+493452998360">0345 2998360</a></p><a class="more" href="https://www.piening-personal.de/de/standorte/piening-halle-saale/">الموقع والوظائف ←</a></article>
 <article class="card" data-search="Randstad Zeitarbeit توظيف مؤقت عمل"><span class="tag">Zeitarbeit</span><h3>Randstad Halle</h3><p>📍 Marktplatz 18, 06108 Halle<br>🕐 المواعيد على الموقع أو بالاتصال<br>📞 <a href="tel:+49345225750">0345 225750</a></p><a class="more" href="https://www.randstad.de/">الموقع والوظائف ←</a></article>
@@ -86,16 +111,16 @@ footer{margin-top:30px;padding:34px 0 96px;border-top:1px solid #dfe6e2;backgrou
 <article class="card" data-search="Piepenbrock تنظيف Gebäudereinigung عمل"><span class="tag">تنظيف وخدمات</span><h3>Piepenbrock Halle</h3><p>📍 Grenzstraße 28, 06112 Halle<br>🕐 المواعيد على الموقع أو بالاتصال<br>📞 <a href="tel:+4934557500">0345 57500</a></p><a class="more" href="https://www.piepenbrock.de/">الموقع والوظائف ←</a></article>
 <article class="card" data-search="GRG تنظيف Gebäudereinigung عمل"><span class="tag">تنظيف</span><h3>GRG Halle</h3><p>📍 Am Steintor 14, 06112 Halle<br>🕐 المواعيد على الموقع أو بالاتصال<br>📞 <a href="tel:+493452099890">0345 2099890</a></p><a class="more" href="https://www.grg.de/">الموقع والوظائف ←</a></article>
 <article class="card" data-search="Jobcenter Arbeitsagentur وظائف بحث عمل"><span class="tag">بحث عن عمل</span><h3>Jobcenter ووكالة العمل</h3><p>وظائف ودعم الباحثين عن عمل وتدريب مهني في هاله.</p><a class="more" href="https://www.jobcenter-hallesaale.de/">Jobcenter Halle ←</a><br><a class="more" href="https://www.arbeitsagentur.de/">وكالة العمل ←</a></article>
-</div><p class="note">نصيحة: خذ معك السيرة الذاتية وبطاقة الإقامة وتصريح العمل إن وجد، واسأل الشركة عن العقد والأجر وساعات العمل قبل التوقيع. لا تدفع مالاً مقابل التوظيف.</p></section>
+</div><p class="note">💡 نصيحة: خذ معك السيرة الذاتية وبطاقة الإقامة وتصريح العمل إن وجد، واسأل الشركة عن العقد والأجر وساعات العمل قبل التوقيع. لا تدفع مالاً مقابل التوظيف.</p></section>
 
-<section id="language"><div class="secHead"><div><h2>🗣️ اللغة</h2><p>دورات الألمانية والاندماج والاعتراف بالشهادات</p></div></div><div class="grid">
-<article class="card" data-search="لغة ألمانية اندماج Integrationskurs"><div class="ico">🇩🇪</div><h3>دورات الاندماج</h3><p>دورات مدعومة والبحث عن مدرسة قريبة.</p><a class="more" href="https://www.bamf.de/">bamf.de ←</a></article>
+<section id="language"><div class="secHead"><div><div class="kicker">06 · تطوير الذات</div><h2>🗣️ اللغة</h2><p>دورات الألمانية والاندماج والاعتراف بالشهادات</p></div></div><div class="grid">
+<article class="card" data-search="لغة ألمانية اندماج Integrationskurs"><div class="ico">🇩🇪</div><h3>دورات الاندماج</h3><p>دورات مدعومة والبحث عن مدرسة قريبة منك.</p><a class="more" href="https://www.bamf.de/">bamf.de ←</a></article>
 <article class="card" data-search="VHS هاله دورات لغة"><div class="ico">🏫</div><h3>VHS Halle</h3><p>المدرسة الشعبية: دورات ألمانية بمستويات مختلفة.</p><a class="more" href="https://www.vhs-halle.de/">vhs-halle.de ←</a></article>
-<article class="card" data-search="اعتراف شهادات Anerkennung تعلم ألمانية"><div class="ico">🎓</div><h3>الاعتراف والتعلّم</h3><p>معادلة المؤهلات ودروس ألمانية مجانية.</p><a class="more" href="https://www.anerkennung-in-deutschland.de/">الاعتراف بالمؤهلات ←</a><br><a class="more" href="https://learngerman.dw.com/">DW Learn German ←</a></article>
+<article class="card" data-search="اعتراف شهادات Anerkennung تعلم ألمانية"><div class="ico">🎓</div><h3>الاعتراف والتعلّم</h3><p>معادلة المؤهلات السورية ودروس ألمانية مجانية.</p><a class="more" href="https://www.anerkennung-in-deutschland.de/">الاعتراف بالمؤهلات ←</a><br><a class="more" href="https://learngerman.dw.com/">DW Learn German ←</a></article>
 </div></section>
 
-<section id="holidays"><div class="secHead"><div><h2>🎉 العطل الرسمية 2027</h2><p>العطل الرسمية في ولاية ساكسونيا-أنهالت — تغلق فيها معظم الدوائر والمحلات</p></div></div>
-<table><tr><th>التاريخ</th><th>اليوم</th><th>العطلة</th></tr>
+<section id="holidays"><div class="secHead"><div><div class="kicker">07 · تقويم الولاية</div><h2>🎉 العطل الرسمية 2027</h2><p>عطل ساكسونيا-أنهالت — تغلق فيها معظم الدوائر والمحلات</p></div></div>
+<div class="tableWrap"><table><thead><tr><th>التاريخ</th><th>اليوم</th><th>العطلة</th></tr></thead><tbody>
 <tr><td>1 يناير 2027</td><td>الجمعة</td><td>رأس السنة Neujahr</td></tr>
 <tr><td>6 يناير 2027</td><td>الأربعاء</td><td>عيد الملوك الثلاثة Heilige Drei Könige</td></tr>
 <tr><td>26 مارس 2027</td><td>الجمعة</td><td>الجمعة العظيمة Karfreitag</td></tr>
@@ -106,11 +131,12 @@ footer{margin-top:30px;padding:34px 0 96px;border-top:1px solid #dfe6e2;backgrou
 <tr><td>3 أكتوبر 2027</td><td>الأحد</td><td>يوم الوحدة الألمانية</td></tr>
 <tr><td>31 أكتوبر 2027</td><td>الأحد</td><td>يوم الإصلاح Reformationstag</td></tr>
 <tr><td>25 ديسمبر 2027</td><td>السبت</td><td>عيد الميلاد الأول</td></tr>
-<tr><td>26 ديسمبر 2027</td><td>الأحد</td><td>عيد الميلاد الثاني</td></tr></table></section>
+<tr><td>26 ديسمبر 2027</td><td>الأحد</td><td>عيد الميلاد الثاني</td></tr>
+</tbody></table></div></section>
 
-<section id="shops"><div class="secHead"><div><h2>🛒 الدكاكين والمحلات والأسواق</h2><p>مواعيد الفتح والإغلاق والمحلات العربية والشرقية والأسواق</p></div></div>
+<section id="shops"><div class="secHead"><div><div class="kicker">08 · تسوّقك اليومي</div><h2>🛒 الدكاكين والمحلات والأسواق</h2><p>مواعيد الفتح والإغلاق والمحلات العربية والشرقية والأسواق</p></div></div>
 <p class="note">القاعدة في ساكسونيا-أنهالت: المحلات تفتح عادة من الاثنين إلى السبت، وتغلق أيام الأحد والعطل الرسمية، مع استثناءات محدودة مثل المخابز ومحلات محطات الوقود والمحطة الرئيسية. تحقق من موعد كل محل قبل الذهاب.</p>
-<div class="grid" style="margin-top:16px">
+<div class="grid" style="margin-top:18px">
 <article class="card" data-search="Celin Market محل عربي شرقي سوبرماركت"><span class="tag">محل شرقي</span><h3>Celin Market</h3><p>📍 Steinweg 20, 06110 Halle<br>🕐 الاثنين–السبت 7:00–20:00</p><a class="more" href="https://halalatlas.de/supermaerkte/halle/celin-market-n5365886422">التفاصيل ←</a></article>
 <article class="card" data-search="Orienta محل عربي شرقي Neustadt"><span class="tag">محل شرقي</span><h3>Orienta — Am Treff</h3><p>📍 Am Treff 1, 06124 Halle-Neustadt<br>🕐 تحقق من المواعيد عند المحل</p><a class="more" href="https://www.google.com/maps/search/Orienta+Am+Treff+1+Halle">على الخريطة ←</a></article>
 <article class="card" data-search="Orienta محل عربي شرقي Meeresbrunnen"><span class="tag">محل شرقي</span><h3>Orienta — Meeresbrunnen</h3><p>📍 Am Meeresbrunnen 5, 06126 Halle<br>🕐 الاثنين–السبت 8:00–20:00<br>📞 <a href="tel:+493456877171">0345 6877171</a></p><a class="more" href="https://www.google.com/maps/search/Orienta+Am+Meeresbrunnen+5+Halle">على الخريطة ←</a></article>
@@ -122,7 +148,7 @@ footer{margin-top:30px;padding:34px 0 96px;border-top:1px solid #dfe6e2;backgrou
 <article class="card" data-search="Neustadt Centrum مركز تسوق محلات"><span class="tag">مراكز تسوق</span><h3>مراكز التسوق</h3><p>Neustadt Centrum وHalle Center Peißen ومحلات Leipziger Straße وMarktplatz في وسط المدينة.</p><a class="more" href="https://www.google.com/maps/search/Einkaufszentrum+Halle+Saale">على الخريطة ←</a></article>
 </div></section>
 
-<section id="sights"><div class="secHead"><div><h2>🏰 المواقع الأثرية والمعالم</h2><p>أجمل أماكن هاله للزيارة مع العناوين والمواعيد</p></div></div><div class="grid">
+<section id="sights"><div class="secHead"><div><div class="kicker">09 · اكتشف هاله</div><h2>🏰 المواقع الأثرية والمعالم</h2><p>أجمل أماكن هاله للزيارة مع العناوين والمواعيد</p></div></div><div class="grid">
 <article class="card" data-search="Moritzburg متحف فن قلعة معلم"><div class="ico">🏰</div><h3>متحف Moritzburg</h3><p>📍 Friedemann-Bach-Platz 5, 06108 Halle<br>🕐 الثلاثاء–الأحد والعطل 10:00–18:00، الاثنين مغلق<br>📞 <a href="tel:+49345212590">0345 212590</a></p><a class="more" href="https://www.kunstmuseum-moritzburg.de/ihr-besuch/">الموقع الرسمي ←</a></article>
 <article class="card" data-search="Händel Haus هاندل متحف موسيقى"><div class="ico">🎼</div><h3>بيت هاندل Händel-Haus</h3><p>📍 Große Nikolaistraße 5, 06108 Halle<br>بيت ميلاد المؤلف غيورغ فريدريش هاندل ومتحف الموسيقى. المواعيد على الموقع.</p><a class="more" href="https://haendelhaus.de/">الموقع الرسمي ←</a></article>
 <article class="card" data-search="Landesmuseum متحف آثار ما قبل التاريخ"><div class="ico">🏺</div><h3>متحف الولاية للآثار</h3><p>📍 Richard-Wagner-Straße 9, 06114 Halle<br>من أهم متاحف ما قبل التاريخ في أوروبا. المواعيد على الموقع.</p><a class="more" href="https://www.landesmuseum-vorgeschichte.de/">الموقع الرسمي ←</a></article>
@@ -134,16 +160,16 @@ footer{margin-top:30px;padding:34px 0 96px;border-top:1px solid #dfe6e2;backgrou
 <article class="card" data-search="Dom كاتدرائية Moritzkirche كنائس تاريخية"><div class="ico">🕍</div><h3>الكاتدرائية والكنائس القديمة</h3><p>كاتدرائية هاله Dom وكنيسة Moritzkirche وكنيسة السوق — عمارة قوطية ونهضوية في وسط المدينة.</p><a class="more" href="https://www.google.com/maps/search/Dom+Halle+Saale">على الخريطة ←</a></article>
 </div></section>
 
-<section id="archive"><div class="secHead"><div><h2>🗂️ الأرشيف والروابط الرسمية</h2><p>منشورات المدونة وروابط الجهات الرسمية</p></div></div>
+<section id="archive"><div class="secHead"><div><div class="kicker">10 · كل شيء في مكان واحد</div><h2>🗂️ الأرشيف والروابط الرسمية</h2><p>منشورات المدونة وروابط الجهات الرسمية</p></div></div>
 <div class="links"><a href="https://syrer-in-halle-saale.blogspot.com/search">🗂️ أرشيف المدونة</a><a href="https://syrer-in-halle-saale.blogspot.com/search/label/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1">أخبار</a><a href="https://syrer-in-halle-saale.blogspot.com/search/label/%D8%AE%D8%AF%D9%85%D8%A7%D8%AA">خدمات</a><a href="https://syrer-in-halle-saale.blogspot.com/search/label/%D8%A5%D9%82%D8%A7%D9%85%D8%A9">إقامة</a><a href="https://syrer-in-halle-saale.blogspot.com/search/label/%D8%B9%D9%85%D9%84">عمل</a><a href="https://syrer-in-halle-saale.blogspot.com/search/label/%D9%84%D8%BA%D8%A9">لغة</a><a href="https://syrer-in-halle-saale.blogspot.com/search/label/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF">مواعيد</a><a href="https://www.halle.de/">مدينة هاله</a><a href="https://service.halle.de/">بوابة الخدمات</a><a href="https://www.bamf.de/">BAMF</a><a href="https://www.arbeitsagentur.de/">وكالة العمل</a><a href="https://www.jobcenter-hallesaale.de/">Jobcenter</a></div></section>
 
-<section id="comments"><div class="secHead"><div><h2>💬 التعليقات والمشاركة</h2><p>شاركنا رأيك وساعد غيرك بنشر المنصة</p></div></div><div class="grid">
+<section id="comments"><div class="secHead"><div><div class="kicker">11 · صوت الجالية</div><h2>💬 التعليقات والمشاركة</h2><p>شاركنا رأيك وساعد غيرك بنشر المنصة</p></div></div><div class="grid">
 <article class="card"><div class="ico">💬</div><h3>علّق على المدونة</h3><p>التعليقات مفتوحة أسفل كل منشور.</p><a class="more" href="https://syrer-in-halle-saale.blogspot.com/">اذهب للتعليقات ←</a></article>
 <article class="card"><div class="ico">📣</div><h3>ناقش على فيسبوك</h3><p>اكتب تعليقك أو سؤالك على صفحتنا.</p><a class="more" href="https://www.facebook.com/profile.php?id=100069102078265">صفحة فيسبوك ←</a></article>
-<article class="card"><div class="ico">↗</div><h3>شارك المنصة</h3><p>أرسل الرابط لمن يحتاجه.</p><div class="share"><a class="wa" target="_blank" rel="noopener" href="https://wa.me/?text=https%3A%2F%2Fr5kzshbnfm-commits.github.io%2Fsyrer-in-halle-saale%2F">واتساب</a><a class="tg" target="_blank" rel="noopener" href="https://t.me/share/url?url=https%3A%2F%2Fr5kzshbnfm-commits.github.io%2Fsyrer-in-halle-saale%2F">تيليغرام</a><a class="fb" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fr5kzshbnfm-commits.github.io%2Fsyrer-in-halle-saale%2F">فيسبوك</a><button class="cp" id="copyBtn" type="button">نسخ الرابط</button></div></article>
+<article class="card"><div class="ico">↗</div><h3>شارك المنصة</h3><p>أرسل الرابط لمن يحتاجه من الأهل والأصدقاء.</p><div class="share"><a class="wa" target="_blank" rel="noopener" href="https://wa.me/?text=https%3A%2F%2Fr5kzshbnfm-commits.github.io%2Fsyrer-in-halle-saale%2F">واتساب</a><a class="tg" target="_blank" rel="noopener" href="https://t.me/share/url?url=https%3A%2F%2Fr5kzshbnfm-commits.github.io%2Fsyrer-in-halle-saale%2F">تيليغرام</a><a class="fb" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fr5kzshbnfm-commits.github.io%2Fsyrer-in-halle-saale%2F">فيسبوك</a><button class="cp" id="copyBtn" type="button">نسخ الرابط</button></div></article>
 </div></section>
 </main>
-<footer><div class="wrap"><img src="cover.svg" alt="السوريين في هالي زالي"><p><strong>السوريين في هالي زالي · Syrer in Halle (Saale)</strong></p><p>منصة مجتمعية مستقلة لخدمة الجالية. المعلومات إرشادية ومحققة بتاريخ 31.12.2026، وتحققوا دائماً من المواعيد والشروط في المصدر الرسمي.</p><p><a href="https://syrer-in-halle-saale.blogspot.com/">المدونة</a> · <a href="https://www.facebook.com/profile.php?id=100069102078265">فيسبوك</a> · <a href="#top">العودة للأعلى ↑</a></p></div></footer>
+<footer><div class="wrap"><img src="cover.svg?v=3" alt="السوريين في هالي زالي — العلم السوري الجديد"><p><strong>السوريين في هالي زالي · Syrer in Halle (Saale)</strong></p><p>منصة مجتمعية مستقلة لخدمة الجالية. المعلومات إرشادية ومحققة بتاريخ 31.12.2026، وتحققوا دائماً من المواعيد والشروط في المصدر الرسمي.</p><p><a href="https://syrer-in-halle-saale.blogspot.com/">المدونة</a> · <a href="https://www.facebook.com/profile.php?id=100069102078265">فيسبوك</a> · <a href="#top">العودة للأعلى ↑</a></p></div></footer>
 <nav class="bottomNav"><a href="#news"><span>📰</span>أخبار</a><a href="#companies"><span>💼</span>عمل</a><a href="#map"><span>🗺️</span>خريطة</a><a href="#shops"><span>🛒</span>محلات</a><a href="https://syrer-in-halle-saale.blogspot.com/"><span>✍️</span>المدونة</a></nav>
 <script>
 function tickClock(){var n=new Date();document.getElementById('clock').textContent=new Intl.DateTimeFormat('ar-EG',{timeZone:'Europe/Berlin',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true}).format(n);document.getElementById('dateLine').textContent=new Intl.DateTimeFormat('ar-EG',{timeZone:'Europe/Berlin',weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(n)+' · هاله'}tickClock();setInterval(tickClock,1000);
@@ -155,5 +181,3 @@ document.getElementById('copyBtn').addEventListener('click',function(){if(naviga
 window.blogFeed=function(d){try{var es=(d.feed&&d.feed.entry)||[];if(!es.length)throw 0;var html='',tick='';es.slice(0,6).forEach(function(e,i){var t=e.title.$t;var link='https://syrer-in-halle-saale.blogspot.com/';(e.link||[]).forEach(function(l){if(l.rel==='alternate')link=l.href});var dt=new Intl.DateTimeFormat('ar-EG',{day:'numeric',month:'long',year:'numeric'}).format(new Date(e.published.$t));if(i<3)html+='<article class="post"><time>'+dt+'</time><h3>'+t+'</h3><a href="'+link+'">اقرأ وعلّق ←</a></article>';tick+='<span>📰 '+t+'</span>'});document.getElementById('latestPosts').innerHTML=html;if(tick)document.getElementById('ticker').innerHTML=tick+tick}catch(x){}};
 var s=document.createElement('script');s.src='https://syrer-in-halle-saale.blogspot.com/feeds/posts/default?alt=json-in-script&max-results=6&callback=blogFeed';document.body.appendChild(s);
 </script></body></html>
-<meta name="color-scheme" content="light only"><style>:root{color-scheme:light only}html,body{background-color:#f4f6f5!important}</style>
-<style>:root{color-scheme:light only}html,body{background:#f4f6f5!important;background-image:none!important;color:#1c2420!important}main{background:#f4f6f5!important}</style>
