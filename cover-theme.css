@@ -48,3 +48,6 @@ nav{background:rgba(3,31,23,.94)!important;border-top:1px solid rgba(233,189,85,
 .hero{background-image:url('media-generation-1640x924-syrer-in-halle-saale-0-2ea8f369-6d5e-4421-bf61-99783eb690a6.webp')!important;background-size:100% auto!important;background-repeat:no-repeat!important;background-position:center top!important}
 .hero::before{display:block!important;content:""!important}
 main article,main .card,main [class*=card],main [class*=Card]{background:linear-gradient(160deg,rgba(13,74,53,.95),rgba(4,38,28,.97))!important;color:#fff7df!important;border:1px solid rgba(233,189,85,.4)!important;border-radius:26px!important}
+html body main article,html body main [class*=card],html body main [class*=Card]{background:linear-gradient(160deg,#0d4a35,#04261c)!important;color:#fff7df!important}
+html body main article h3,html body main article h2{color:#fff0b3!important}
+html body main article p{color:#e7f2e9!important}
