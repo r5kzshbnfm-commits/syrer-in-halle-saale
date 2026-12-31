@@ -62,3 +62,4 @@ var panel=document.getElementById('panel');
 new MutationObserver(function(){panel.querySelectorAll('p').forEach(function(p){if(p.textContent.indexOf('طقس هاله الآن')===0)p.remove()})}).observe(panel,{childList:true});
 })();
 </script>
+<style>#scene.portrait #wxbar{top:14.7%;left:3%;width:94%;font-size:clamp(11px,3vw,16px);padding:8px 10px}#scene.portrait #wxbar .t{font-size:clamp(24px,7vw,38px)}</style>
