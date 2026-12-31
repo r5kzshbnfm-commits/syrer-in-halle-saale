@@ -32,3 +32,10 @@ footer{background:#02150f!important;color:var(--muted)!important;border-top:1px 
 ::selection{background:var(--gold);color:#17351f}
 @media(max-width:640px){.hero{padding-top:57vw!important}.hero::before{height:57vw}.hero::after{top:calc(57vw - 70px);height:80px}nav a{padding:.4rem .65rem!important}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* أعلام ترفرف وصور تنبض بالحياة */
+h1::after{content:" 🇸🇾 🇩🇪";display:inline-block;transform-origin:20% 80%;animation:flagWave 1.6s ease-in-out infinite alternate;filter:drop-shadow(0 6px 10px rgba(0,0,0,.55))}
+@keyframes flagWave{from{transform:rotate(-4deg) skewY(-3deg)}to{transform:rotate(5deg) skewY(4deg) translateY(-6px) scale(1.08)}}
+img{border:1px solid rgba(233,189,85,.45);box-shadow:0 16px 38px rgba(0,0,0,.42),0 0 24px rgba(233,189,85,.18);animation:imgAlive 6s ease-in-out infinite alternate;transition:transform .35s,filter .35s}
+img:hover,img:active{animation-play-state:paused;transform:scale(1.045) rotate(-1deg);filter:brightness(1.12) saturate(1.15)}
+@keyframes imgAlive{from{transform:translateY(0) rotate(-.4deg) scale(1)}to{transform:translateY(-7px) rotate(.6deg) scale(1.015)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
