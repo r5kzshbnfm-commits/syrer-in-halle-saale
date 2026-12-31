@@ -40,3 +40,23 @@ fetch('https://api.open-meteo.com/v1/forecast?latitude=51.4825&longitude=11.9699
 })();
 (function(){function clean(){document.querySelectorAll('.ticker,.marquee,#news,[id*=news],[class*=ticker],[class*=breaking]').forEach(function(e){e.style.display='none';});document.querySelectorAll('a,button').forEach(function(e){var t=(e.textContent||'').trim();if(t==='الأخبار'||t.indexOf('عاجل')>-1)e.style.display='none';});document.querySelectorAll('section').forEach(function(s){var h=s.querySelector('h2');if(h&&/أخبار|عاجل/.test(h.textContent))s.style.display='none';});var sub=document.querySelector('.hero p,.blog-description');if(sub)sub.textContent='منصة خدمات ودليل مدينة عملي للسوريين في هاله: مواعيد وعطل، خريطة، محلات عربية، شركات عمل وZeitarbeit وSecurity وتنظيف، معالم، بحث وتعليقات.';document.title='السوريين في هالي زالي | منصة خدمات ودليل مدينة';}clean();setTimeout(clean,800);setTimeout(clean,2000);})();
 (function(){function h(){document.querySelectorAll('a,button').forEach(function(e){if(/أخبار|عاجل/.test(e.textContent||''))e.style.display='none';});}h();setTimeout(h,900);setTimeout(h,2200);})();
+(function(){var css='.hero{min-height:100svh!important;padding-top:0!important;background-size:cover!important;background-position:center!important;display:flex!important;align-items:flex-end!important}'
++'.hero::before{height:100%!important;background-size:cover!important}'
++'.heroGrid{width:100%;background:linear-gradient(transparent,rgba(3,31,23,.88) 30%,rgba(3,31,23,.96));padding-top:3.5rem!important;border-radius:0}'
++'.blog-cover{min-height:100svh!important;background-size:cover!important;background-position:center!important}'
++'.cover-flags{gap:1rem!important;font-size:0!important}'
++'.real-flag{position:relative;width:104px;height:68px;border-radius:4px 10px 10px 4px;overflow:hidden;transform-origin:0 50%;box-shadow:0 14px 30px rgba(0,0,0,.55),0 0 22px rgba(233,189,85,.35);animation:cloth 1.8s ease-in-out infinite alternate}'
++'.real-flag::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.34) 0 10px,rgba(0,0,0,.20) 18px 28px,rgba(255,255,255,.10) 36px 46px);background-size:92px 100%;animation:waveLight 1.15s linear infinite;mix-blend-mode:overlay}'
++'.real-flag::after{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(90deg,#6b4a12,#ffe9a3,#8a641c)}'
++'@keyframes cloth{from{transform:perspective(520px) rotateY(-17deg) skewY(-2.5deg) rotate(-1.5deg)}to{transform:perspective(520px) rotateY(15deg) skewY(3deg) rotate(1.8deg) translateY(-5px)}}'
++'@keyframes waveLight{from{background-position:0 0}to{background-position:92px 0}}'
++'.flag-syria{background:linear-gradient(#007a3d 0 33.3%,#fff 33.3% 66.6%,#111 66.6%);animation-delay:0s}'
++'.flag-syria i{position:absolute;top:39%;color:#ce1126;font-style:normal;font-size:17px;line-height:1;text-shadow:0 1px 2px rgba(0,0,0,.25)}'
++'.flag-kurd{background:linear-gradient(#ed2024 0 33.3%,#fff 33.3% 66.6%,#278e43 66.6%);animation-delay:.3s}'
++'.flag-kurd i{position:absolute;left:50%;top:50%;width:30px;height:30px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,#ffd21f 0 34%,transparent 36%),repeating-conic-gradient(from 0deg,#ffd21f 0 7deg,transparent 7deg 17deg);filter:drop-shadow(0 1px 2px rgba(0,0,0,.3))}'
++'.flag-germany{background:linear-gradient(#111 0 33.3%,#dd0000 33.3% 66.6%,#ffce00 66.6%);animation-delay:.6s}'
++'@media(max-width:640px){.real-flag{width:88px;height:58px}.cover-flags{gap:.65rem!important}}'
++'@media(prefers-reduced-motion:reduce){.real-flag,.real-flag::before{animation:none!important}}';
+var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
+function real(){var f=document.querySelector('.cover-flags');if(!f||f.dataset.real)return;f.dataset.real='1';f.innerHTML='<span class="real-flag flag-syria" role="img" aria-label="علم سوريا يرفرف"><i style="left:18%">★</i><i style="left:43%">★</i><i style="left:68%">★</i></span><span class="real-flag flag-kurd" role="img" aria-label="علم كردستان يرفرف"><i></i></span><span class="real-flag flag-germany" role="img" aria-label="علم ألمانيا يرفرف"></span>';}
+real();setTimeout(real,600);})();
