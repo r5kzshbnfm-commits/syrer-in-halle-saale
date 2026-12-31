@@ -39,3 +39,7 @@ img{border:1px solid rgba(233,189,85,.45);box-shadow:0 16px 38px rgba(0,0,0,.42)
 img:hover,img:active{animation-play-state:paused;transform:scale(1.045) rotate(-1deg);filter:brightness(1.12) saturate(1.15)}
 @keyframes imgAlive{from{transform:translateY(0) rotate(-.4deg) scale(1)}to{transform:translateY(-7px) rotate(.6deg) scale(1.015)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.eyebrow{background:rgba(3,31,23,.9)!important;border:1px solid rgba(233,189,85,.55)!important;border-radius:999px!important;padding:.45rem .9rem!important}
+h1 span,h2 span{color:#fff0b3!important}
+nav{background:rgba(3,31,23,.94)!important;border-top:1px solid rgba(233,189,85,.4)!important;backdrop-filter:blur(14px)}
+.ticker,.marquee{background:#073527!important;color:#fff0b3!important;border-block:1px solid rgba(233,189,85,.4)}
