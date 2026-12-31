@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="924" viewBox="0 0 1640 924">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#f5f8f6"/><stop offset="1" stop-color="#e7efe9"/></linearGradient>
+<linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#006b36"/><stop offset="1" stop-color="#00a651"/></linearGradient>
+<linearGradient id="pill" x1="0" x2="1"><stop offset="0" stop-color="#007a3d"/><stop offset="1" stop-color="#00a651"/></linearGradient>
+<clipPath id="flag"><path d="M620 128 Q730 92 820 128 Q910 164 1020 128 L1020 252 Q910 288 820 252 Q730 216 620 252 Z"/></clipPath>
+</defs>
+<rect width="1640" height="924" fill="url(#bg)"/>
+<circle cx="1510" cy="70" r="330" fill="#007a3d" opacity=".07"/><circle cx="90" cy="850" r="360" fill="#ce1126" opacity=".05"/>
+<circle cx="820" cy="470" r="405" fill="none" stroke="#d9e2dc" stroke-width="2"/><circle cx="820" cy="470" r="345" fill="none" stroke="#e5ebe7" stroke-width="18"/>
+<rect x="34" y="34" width="1572" height="856" rx="42" fill="none" stroke="#cfd9d2" stroke-width="2"/>
+<g><rect x="0" y="0" width="1640" height="18" fill="#007a3d"/><rect x="0" y="18" width="1640" height="18" fill="#ffffff"/><rect x="0" y="36" width="1640" height="18" fill="#17211c"/></g>
+<path d="M0 924 L0 800 L110 800 L110 748 L190 748 L190 812 L290 812 L290 700 L322 700 L342 610 L362 700 L394 700 L394 812 L520 812 L520 752 L650 752 L650 818 L790 818 L790 730 L820 730 L838 646 L856 730 L900 730 L900 818 L1040 818 L1040 758 L1170 758 L1170 812 L1280 812 L1280 706 L1312 706 L1332 618 L1352 706 L1384 706 L1384 812 L1490 812 L1490 756 L1640 756 L1640 924 Z" fill="#cbd6cf"/>
+<g fill="#aebbb3"><rect x="326" y="678" width="32" height="134"/><path d="M318 678 L342 588 L366 678 Z"/><rect x="822" y="712" width="32" height="106"/><path d="M814 712 L838 624 L862 712 Z"/><rect x="1316" y="684" width="32" height="128"/><path d="M1308 684 L1332 596 L1356 684 Z"/></g>
+<g clip-path="url(#flag)"><rect x="610" y="84" width="420" height="58" fill="url(#gr)"/><rect x="610" y="142" width="420" height="58" fill="#ffffff"/><rect x="610" y="200" width="420" height="92" fill="#17211c"/></g>
+<path d="M620 128 Q730 92 820 128 Q910 164 1020 128 L1020 252 Q910 288 820 252 Q730 216 620 252 Z" fill="none" stroke="#c8d4cc" stroke-width="4"/>
+<text x="730" y="190" font-family="Arial" font-size="46" fill="#ce1126" text-anchor="middle">★</text><text x="820" y="201" font-family="Arial" font-size="46" fill="#ce1126" text-anchor="middle">★</text><text x="910" y="190" font-family="Arial" font-size="46" fill="#ce1126" text-anchor="middle">★</text>
+<text x="820" y="432" font-family="Arial, sans-serif" font-size="122" font-weight="900" fill="#17211c" text-anchor="middle">السوريين في هالي زالي</text>
+<text x="820" y="506" font-family="Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="13" fill="#5d6d64" text-anchor="middle">SYRER IN HALLE (SAALE)</text>
+<g><rect x="590" y="546" width="200" height="9" rx="4.5" fill="#007a3d"/><rect x="808" y="546" width="24" height="9" rx="4.5" fill="#ce1126"/><rect x="850" y="546" width="200" height="9" rx="4.5" fill="#17211c"/></g>
+<text x="820" y="626" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#37423c" text-anchor="middle">أخبار  •  خدمات  •  إقامة  •  عمل  •  لغة  •  مواعيد</text>
+<g><rect x="570" y="668" width="500" height="72" rx="36" fill="url(#pill)"/><text x="820" y="716" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff" text-anchor="middle">منصة الجالية في هاله (زاله)</text></g>
+</svg>
